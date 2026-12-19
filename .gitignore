@@ -1,0 +1,55 @@
+.env
+.venv/
+__pycache__/
+*.db
+.pytest_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.sql
+*.dump
+
+# Generated reports and personal data
+*.xlsx
+*.xls
+*.csv
+static/uploads/
+uploads/
+data/
+backups/
+
+# Application logs
+*.log
+logs/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+
+# Archives
+*.zip
+*.tar.gz
+*.bak
